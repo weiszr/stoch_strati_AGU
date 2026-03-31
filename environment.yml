@@ -1,0 +1,35 @@
+# Conda environment specification for stoch_strati
+# Stochastic Stratigraphy Monte Carlo Simulation
+#
+# Create environment: conda env create -f environment.yml
+# Activate: conda activate stoch-strati
+# Update: conda env update -f environment.yml --prune
+
+name: stoch-strati
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Core Python
+  - python=3.11.4
+
+  # Numerical computing
+  - numpy=2.0.0
+  - scipy=1.11.2
+  - numba=0.58.0
+
+  # Visualization
+  - matplotlib=3.8.0
+
+  # Progress bars
+  - tqdm=4.66.0
+
+  # Data analysis (for figure generation)
+  - pandas=2.1.0
+
+  # Symbolic math (for elasticity derivations)
+  - sympy=1.12
+
+  # Jupyter support (optional, for analysis notebooks)
+  - jupyter
+  - ipykernel
